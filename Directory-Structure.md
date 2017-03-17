@@ -3,5 +3,5 @@
 
 ##### Entry Points
 The application needs an index.html where the react application will be rendered, and the actual top level react app component to be rendered. These files can also live in the top level of the repository, but for the purpose of this tutorial, index.html will exist in the top level directory, and App.js, our top level app component file will live in src/. 
-![Directory Structure](http://imgur.com/gTaDFp5)
+[](http://i.imgur.com/gTaDFp5.png)
 
