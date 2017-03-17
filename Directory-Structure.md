@@ -33,6 +33,6 @@ export default class App extends Component {
 }
 ```
 * App.js doesn't necessarily have to have anything in it at this point. Right now we're importing react and React.Component from which App is extended. App is exported so it can be accessed elsewhere in the project. At present, App doesn't need to do anything complicated, returning a simple message is sufficient. One thing to note is that whenever Html is returned, it must all be surrounded by a single selector. 
-&nbsp;&nbsp;
-&nbsp;&nbsp;
+  
+  
 Next &nbsp;&nbsp; → &nbsp;&nbsp; [Configuring Webpack & Babel]()
