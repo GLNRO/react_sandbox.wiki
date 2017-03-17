@@ -15,12 +15,14 @@ npm init
 
 * Additional configuration packages include file-loader and html-webpack-plugin for webpack. 
 
-###### Installing packages
+##### 2. Installing packages
+
+##### Installing production depencies
 ```bash
 npm install <package-name> --save
 ```
 
-###### Installing dev dependencies
+##### Installing dev dependencies
 ```bash
 npm install <package-name> --save-dev
 ```
