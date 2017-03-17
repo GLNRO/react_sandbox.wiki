@@ -6,5 +6,5 @@ If you happen to notice something critical missing in a explanation, have sugges
 
 ## Table of Contents
 1. Configuration
- a. Initialization Checklist
+   * Initialization Checklist
 2. Rendering Hello World
