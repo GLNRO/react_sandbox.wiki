@@ -17,12 +17,12 @@ npm init
 
 ##### 2. Installing packages
 
-##### Installing production depencies
+###### Installing production depencies
 ```bash
 npm install <package-name> --save
 ```
 
-##### Installing dev dependencies
+###### Installing dev dependencies
 ```bash
 npm install <package-name> --save-dev
 ```
