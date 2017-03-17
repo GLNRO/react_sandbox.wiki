@@ -28,3 +28,6 @@ npm install <package-name> --save-dev
 ```
 
 Feel free to copy the dependencies directly from the package.json or install them individually. Remember to add node_modules/ to the .gitignore. 
+  
+   
+Next &nbsp;&nbsp; → &nbsp;&nbsp; [Setup Directory](https://github.com/GLNRO/react_sandbox/wiki/Directory-Structure)
